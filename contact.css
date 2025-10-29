@@ -1,0 +1,29 @@
+@font-face{
+    src: url(fonts/determination.ttf);
+    font-family: Determination;
+}
+body{
+    font-family: Determination;
+    background-color: black;
+    color: white;
+    padding: 0px 200px 0px 200px;
+    margin: 0;
+}
+h1{
+    text-align: center;
+    color: yellow;
+    font-size: 3em;
+}
+div{
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+footer{
+    background-color: black;
+    color: white;
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    padding: 50px;
+    text-align: center;
+    box-shadow: 0px 0px 20px black;
+}

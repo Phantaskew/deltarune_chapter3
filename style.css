@@ -1,0 +1,128 @@
+@font-face {
+    src: url(fonts/determination.ttf);
+    font-family: Determination;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    background-image: url(images/background.gif);
+    margin: 0;
+    font-family: Determination;
+    animation-name: backgroundMove;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+}
+.navbar{
+    background-color: black;
+    overflow: hidden;
+}
+.navbar ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+.navbar li{
+    color: white;
+    float: left;
+    padding: 10px;
+    min-width: 150px;
+    text-align: center;
+}
+.navbar li:hover{
+    background-color: hsl(0, 0%, 20%);
+}
+.navbarLogo{
+    height: 40px;
+    float: left;
+    padding: 5px;
+}
+.mainContent{
+    max-width: 80vw;
+    box-shadow: 0px 0px 20px black;
+    margin-left: 10vw;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.mainImgContainer{
+    position: relative;
+    display: inline-block;
+    width: 80vw;
+    height: 95vh;
+    margin-bottom: 15px;
+}
+.mainImg{
+    position: absolute;
+    width: 100%;
+    left: 0;
+}
+.mainLogo{
+    position: absolute;
+    width: 80%;
+    left: 120px;
+    top: 120px;
+    filter: drop-shadow(0px 0px 20px black);
+}
+.trailer{
+    width: 99%;
+    height: 700px;
+    border: 3px solid hsla(0, 0%, 100%, 0.13);
+    margin-bottom: 15px;
+}
+.trailer:hover{
+    border: 3px solid white;
+}
+.downloadArea{
+    font-size: 2em;
+    font-weight: bold;
+}
+.downloadArea h1{
+    font-size: 3rem;
+}
+.downloadArea a{
+    font-size: 2rem;
+    text-decoration: none;
+    color: white;
+}
+.downloadArea a:hover{
+    color: hsl(234, 100%, 63%);
+}
+.lowerContent{
+    display: flow-root;
+    font-size: 1.8em;
+    min-height: fit-content;
+    background-color: black;
+    box-shadow: 0px 0px 20px black;
+}
+.leftContent{
+    display: inline-block;
+    text-align: left;
+    width: 60%;
+    padding-left: 100px;
+    padding-top: 20px;
+}
+.leftContent p{
+    padding: 0;
+    margin: 0;
+}
+.rightContent{
+    float: right;
+    width: 40%;
+}
+.rightContent img{
+    width: 60%;
+}
+footer{
+    background-color: black;
+    color: white;
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    padding: 50px;
+    text-align: center;
+    box-shadow: 0px 0px 20px black;
+}
+@keyframes backgroundMove{
+    to{background-position: -240px 240px;}
+}
